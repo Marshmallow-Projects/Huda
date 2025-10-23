@@ -78,13 +78,14 @@ Huda is designed to **filter noise from truth** — not to argue, but to guide.
 Licensed under **Marshmallow.Projects Open License**.
 Commercial or ad-supported use requires written consent.
 
----
 
 ## 🌙 Built by
+### Marshmallow.Projects
 
-**Marshmallow.Projects** —
-Redefining how AI thinks, speaks, and believes.
+* Facebook — [Marshmallow Projects](https://www.facebook.com/Marshmallow.Projects)
 
-📎 [Facebook](https://www.facebook.com/Marshmallow.Projects)
-📎 [Instagram](https://www.instagram.com/marshmallow.projects/)
-📎 [GitHub](https://github.com/Marshmallow-Projects)
+* Instagram — [@marshmallow.projects](https://www.instagram.com/marshmallow.projects/)
+
+* GitHub — [Marshmallow-Projects](https://github.com/Marshmallow-Projects)
+
+![Portfolio Footer](https://github.com/user-attachments/assets/6cb0f24f-16e2-4252-9240-b854d57bf035)
